@@ -26,4 +26,4 @@ Each release includes:
 
 Questions and problems: [aloud.happen.run/support](https://aloud.happen.run/support).
 
-Copyright (c) 2026 Tab0 Inc. All rights reserved.
+Copyright (c) 2027 Tab0 Inc. All rights reserved.
